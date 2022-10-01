@@ -1,0 +1,1 @@
+The **Conda environment** used to test the code in Oracle Data Science is: **Computer Vision for GPU on Python 3.7**
